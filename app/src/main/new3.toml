@@ -1,0 +1,4 @@
+toml
+[plugins]
+# ... existing pluginshilt = { id = "com.google.dagger.hilt.android", version.ref = "hilt" } # ADD THIS HERE
+    

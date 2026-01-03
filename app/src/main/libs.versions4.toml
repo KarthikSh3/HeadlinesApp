@@ -1,0 +1,8 @@
+toml
+[versions]
+# ... other versions
+datastore = "1.1.1"
+
+[libraries]
+# ... other libraries
+androidx-datastore-preferences = { group = "androidx.datastore", name = "datastore-preferences", version.ref = "datastore" }

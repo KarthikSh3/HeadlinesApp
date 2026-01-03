@@ -1,0 +1,8 @@
+toml
+[versions]
+# ... existing versions
+hiltNavigationCompose = "1.2.0"
+
+[libraries]
+# ... existing libraries
+androidx-hilt-navigation-compose = { group = "androidx.hilt", name = "hilt-navigation-compose", version.ref = "hiltNavigationCompose" }

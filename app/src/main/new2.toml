@@ -1,0 +1,2 @@
+toml
+hilt = { id = "com.google.dagger.hilt.android", version.ref = "hilt" } # REMOVE THIS

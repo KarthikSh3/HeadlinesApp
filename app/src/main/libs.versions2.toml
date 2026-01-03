@@ -1,0 +1,9 @@
+toml
+[versions]
+# ... existing versions
+webview-multiplatform = "1.9.20"
+
+[libraries]
+# ... existing libraries
+# Add this line:
+webview-multiplatform = { group = "io.github.kevinnzou", name = "compose-webview-multiplatform", version.ref = "webview-multiplatform" }
